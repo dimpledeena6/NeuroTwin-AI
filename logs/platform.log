@@ -1,0 +1,76 @@
+[2026-06-30 22:51:40] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-06-30 22:51:45] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:47:30] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-06-30 23:47:36] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:47:36] [INFO] [prediction_agent.py:141] - Model trained and saved successfully to C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib. Accuracy: 97.50%
+[2026-06-30 23:49:10] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-06-30 23:49:13] [ERROR] [monitoring_agent.py:86] - Error calculating system health: could not convert string to float: 'NOT_A_FLOAT'
+Traceback (most recent call last):
+  File "C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\agents\monitoring_agent.py", line 41, in calculate_system_health
+    cpu = float(row.get("CPU Usage", 0.0))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: 'NOT_A_FLOAT'
+[2026-06-30 23:49:13] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:49:13] [INFO] [helpers.py:73] - Database reset trigger fired. Clearing Streamlit cache...
+[2026-06-30 23:49:13] [INFO] [helpers.py:54] - Generating a fresh telemetry metrics dataset...
+[2026-06-30 23:49:13] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:49:13] [INFO] [prediction_agent.py:141] - Model trained and saved successfully to C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib. Accuracy: 98.00%
+[2026-06-30 23:49:14] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:49:14] [INFO] [prediction_agent.py:141] - Model trained and saved successfully to C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib. Accuracy: 97.50%
+[2026-06-30 23:49:14] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:49:40] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-06-30 23:49:42] [ERROR] [monitoring_agent.py:86] - Error calculating system health: could not convert string to float: 'NOT_A_FLOAT'
+Traceback (most recent call last):
+  File "C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\agents\monitoring_agent.py", line 41, in calculate_system_health
+    cpu = float(row.get("CPU Usage", 0.0))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: 'NOT_A_FLOAT'
+[2026-06-30 23:49:42] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:49:42] [INFO] [helpers.py:73] - Database reset trigger fired. Clearing Streamlit cache...
+[2026-06-30 23:49:42] [INFO] [helpers.py:54] - Generating a fresh telemetry metrics dataset...
+[2026-06-30 23:49:42] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:49:43] [INFO] [prediction_agent.py:141] - Model trained and saved successfully to C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib. Accuracy: 98.00%
+[2026-06-30 23:49:43] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:49:44] [INFO] [prediction_agent.py:141] - Model trained and saved successfully to C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib. Accuracy: 97.50%
+[2026-06-30 23:49:44] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:53:15] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-06-30 23:53:20] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-06-30 23:53:52] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 00:01:11] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 00:01:14] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 00:04:45] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 00:04:49] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 00:13:34] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 00:13:40] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 00:14:17] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 00:14:21] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 00:18:28] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 00:18:33] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 00:22:27] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 00:22:30] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:04:37] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 01:04:42] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:19:49] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 01:19:53] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:28:10] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 01:28:14] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:32:35] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 01:32:39] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:37:01] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 01:39:39] [INFO] [logger.py:50] - NeuroTwin AI Central Logger initialized successfully.
+[2026-07-01 01:39:45] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:39:46] [INFO] [prediction_agent.py:141] - Model trained and saved successfully to C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib. Accuracy: 97.50%
+[2026-07-01 01:39:46] [ERROR] [monitoring_agent.py:86] - Error calculating system health: could not convert string to float: 'NOT_A_FLOAT'
+Traceback (most recent call last):
+  File "C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\agents\monitoring_agent.py", line 41, in calculate_system_health
+    cpu = float(row.get("CPU Usage", 0.0))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: 'NOT_A_FLOAT'
+[2026-07-01 01:39:46] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:39:46] [INFO] [helpers.py:73] - Database reset trigger fired. Clearing Streamlit cache...
+[2026-07-01 01:39:46] [INFO] [helpers.py:54] - Generating a fresh telemetry metrics dataset...
+[2026-07-01 01:39:46] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:39:47] [INFO] [prediction_agent.py:141] - Model trained and saved successfully to C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib. Accuracy: 98.50%
+[2026-07-01 01:39:47] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
+[2026-07-01 01:39:47] [INFO] [prediction_agent.py:141] - Model trained and saved successfully to C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib. Accuracy: 97.50%
+[2026-07-01 01:39:48] [INFO] [prediction_agent.py:39] - Random Forest model loaded successfully from C:\Users\dimpl\OneDrive\Documents\NeuroTwin Ai\models\failure_predictor.joblib
